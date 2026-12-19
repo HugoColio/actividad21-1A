@@ -11,7 +11,7 @@ El pasado domingo realizamos una increíble travesía de **18 kilómetros**.
 ## Detalles del recorrido
 Salimos temprano con buen tiempo y vistas despejadas.
 
-![Vista de la ruta en montaña](/assets/images/ruta.jpg)
+![Vista de la ruta en montaña]({{ '/assets/images/ruta.jpg' | relative_url }})
 
 * Desnivel acumulado: 850 metros.
 ---
@@ -27,6 +27,6 @@ El pasado domingo realizamos una increíble travesía de **18 kilómetros**.
 ## Detalles del recorrido
 Salimos temprano con buen tiempo y vistas despejadas.
 
-![Vista de la ruta en montaña](/assets/images/ruta.jpg)
+![Vista de la ruta en montaña]({{ '/assets/images/ruta.jpg' | relative_url }})
 
 * Desnivel acumulado: 850 metros.

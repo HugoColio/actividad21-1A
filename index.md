@@ -24,7 +24,7 @@ Este es el portal oficial para organizar nuestras **rutas de montaña** y compar
 | Picos de Europa | Alta | 18 km |
 | Senda Costera | Baja | 10 km |
 
-![Paisaje de montaña de portada](/assets/images/portada.jpg)
+![Paisaje de montaña de portada]({{ '/assets/images/portada.jpg' | relative_url }})
 
 Para inscribirte desde terminal:
 ```bash

@@ -12,4 +12,4 @@ Abrimos inscripciones para nuestra última ruta del año.
 | :--- | :--- |
 | 08:30 | Plaza Mayor |
 
-![Cartel de la salida](/assets/images/ruta.jpg)
+![Cartel de la salida]({{ '/assets/images/ruta.jpg' | relative_url }})

@@ -8,4 +8,4 @@ tags: [invierno]
 
 En invierno es fundamental vestir por capas.
 
-![Equipo de invierno](/assets/images/portada.jpg)
+![Equipo de invierno]({{ '/assets/images/portada.jpg' | relative_url }})
